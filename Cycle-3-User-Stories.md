@@ -4,7 +4,7 @@ After clicking begin, I see my hand of cards, sorted by suit and in increasing o
 
 US 3.2
 As a user, I will be able to click on a card in my hand, which will cause a "Play Card" button to appear in the lower left
-corner of the screen. Pressing the "Play Card" button will cause the selected card to be "played" and it move the card from my 
+corner of the screen. Pressing the "Play Card" button will cause the selected card to be "played" and it will move the card from my 
 hand to the center of the table.
 
 US 3.3
