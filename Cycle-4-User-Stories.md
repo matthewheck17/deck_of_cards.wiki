@@ -1,3 +1,3 @@
-US 3.1 As a user, I will be able visit https://matthewheck17.github.io/deck_of_cards/, and click on Play a Game -> Hearts -> Begin. After clicking begin, I see instructions saying "choose two cards to pass to the right".
+US 3.1 As a user, I will be able visit https://matthewheck17.github.io/deck_of_cards/, and click on Play a Game -> Hearts -> Begin. After clicking begin, I will see instructions saying "choose two cards to pass to the right".
 
 US 3.2 As a user, I will be able to click on any two cards in my hand, and after two cards are selected, I will see a button saying "pass cards" that will cause the selected cards to be passed to the right. When the two cards are passed to the right, I will receive two cards from the computer player on my left and the cards received from the left opponent will be sorted into my hand.
