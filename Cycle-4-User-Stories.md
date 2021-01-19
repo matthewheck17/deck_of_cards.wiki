@@ -1,7 +1,6 @@
 US 3.1 As a user, I will be able visit https://matthewheck17.github.io/deck_of_cards/, and click on Play a Game -> Hearts -> Begin. After clicking begin, I will see instructions saying "choose two cards to pass to the right". 
   
 -If I click a card in my hand, it will move upwards indicating that it has been selected. 
-  
 -If I click a second card, that card will also move upwards indicating that it is selected as well. 
   
 -If I click one of the cards that is already selected, that card will be deselected. 
