@@ -6,7 +6,7 @@ US 4.1 As a user, I will be able visit https://matthewheck17.github.io/deck_of_c
   
 -If I click one of the cards that is already selected, that card will be deselected. 
   
--If I there are already two cards that are selected and I click a different card, the card that was selected first will be deselected.
+-If there are already two cards that are selected and I click a different card, the card that was selected first will be deselected.
 
 
 
