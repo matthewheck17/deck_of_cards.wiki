@@ -3,3 +3,5 @@ US 6.1 As a user, I will be able visit https://matthewheck17.github.io/deck_of_c
 US 6.2 As the round is played out, I will see the border around each player's hand change its color when it is their turn as an indication that they are up. When they play a card, the border will revert to its original color.
 
 US 6.3 After each player has played one card, the round will end. This will be signified by a message being displayed that will indicate which player won the trick. (The winner of the trick is whoever played the highest card following the suit of the card that started the round.) This message will show for 1.5 seconds and then the next round will begin, with the winner of the trick starting the next round.
+- The lead card of the second round cannot be a heart, but a player may play a heart if that player cannot follow suit.
+
