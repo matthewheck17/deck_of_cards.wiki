@@ -4,4 +4,4 @@ US 7.1 As a user I will be able to visit https://matthewheck17.github.io/deck_of
 
 US 7.2 During the game, as computer controlled players play cards to the center of the table, I will see their hands compress, meaning if the played card was on the left side of their hand all cards further to the left will shift to the right and if the played card was on the right side of their hand all cards further to the right will shift to the left.
 
-US 7.3 As a user, I will be able to play three rounds of the hearts game. It will be possible to lead with a heart in the third round if a heart was laid in the second round.
+US 7.3 As a user, I will be able to play three rounds of the hearts game. It will be possible to lead with a heart in the third round if a heart was played in the second round.
