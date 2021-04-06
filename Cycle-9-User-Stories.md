@@ -1,0 +1,1 @@
+US 9.1 As a user I will be able to visit https://matthewheck17.github.io/deck_of_cards/, and click on Play a Game -> Hearts -> Begin. As each round plays out, I will see text above my hand that says which player is currently winning the trick and with which card. (Ex. James has it with the King of Clubs)
